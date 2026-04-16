@@ -87,4 +87,30 @@ Potential limitations include:
 
 ## Reproducibility
 
-All results are generated in:
+All results are generated in: analysis.ipynb
+
+To reproduce:
+1. Place all CSV files in the same directory
+2. Open the notebook in VS Code or Jupyter
+3. Run all cells sequentially
+
+No external data or hidden dependencies are used.
+
+---
+
+## Tools
+
+- Python  
+- pandas  
+- numpy  
+- matplotlib  
+- statsmodels  
+
+---
+
+## Notes
+
+This project is designed to mirror an applied research workflow, with emphasis on:
+- clear identification strategy  
+- transparent data work  
+- interpretable econometric results
